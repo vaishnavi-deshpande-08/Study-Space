@@ -1,0 +1,6 @@
+{
+  "name": "Study Space",
+  "description": "Study Space is a personal student productivity companion designed to help students organize their academic life, manage tasks and assignments, track study sessions, build consistent habits, and stay motivated.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
